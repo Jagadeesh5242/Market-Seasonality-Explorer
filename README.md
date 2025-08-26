@@ -161,3 +161,6 @@ market-seasonality-explorer/
 - Fallback UI for missing or incomplete data.
 - Real-time orderbook auto-reconnects on failure.
 - ErrorBoundary prevents app crashes from unhandled errors.
+<img width="1924" height="1084" alt="Screenshot 2025-07-26 215854" src="https://github.com/user-attachments/assets/2c1dd249-4790-41c7-9d38-bfcbc72c106b" />
+<img width="1924" height="1084" alt="Screenshot 2025-07-25 235054" src="https://github.com/user-attachments/assets/e78eacbc-aaa7-49e7-aa1c-c8d30dcd33a2" />
+<img width="1924" height="1084" alt="Screenshot 2025-07-24 145921" src="https://github.com/user-attachments/assets/e02cf0ed-663e-4010-8e02-75175d5780b4" />
