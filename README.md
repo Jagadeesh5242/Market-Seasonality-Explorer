@@ -161,6 +161,3 @@ market-seasonality-explorer/
 - Fallback UI for missing or incomplete data.
 - Real-time orderbook auto-reconnects on failure.
 - ErrorBoundary prevents app crashes from unhandled errors.
-
-## License
-MIT
